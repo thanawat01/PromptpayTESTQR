@@ -7,12 +7,12 @@
 ## โครงสร้าง
 | ไฟล์ | หน้าที่ |
 |---|---|
-| `index.html`, `style.css`, `app.js` | หน้าร้าน ตะกร้า และหน้าชำระเงิน (มีตัวนับถอยหลัง 10 นาที) |
+| `index.html`, `style.css`, `shop.js` | หน้าร้าน ตะกร้า และหน้าชำระเงิน (มีตัวนับถอยหลัง 10 นาที) |
 | `products.js` | รายการสินค้า/ราคา ขนส่ง และชื่อร้านที่แสดงบน QR (แก้ที่นี่ที่เดียว) |
 | `promptpay.js` | สร้าง payload Thai QR Payment (EMVCo + CRC16) |
 | `api/create-qr.js` | `POST /api/create-qr` สร้าง QR + token ที่หมดอายุใน 10 นาที |
 | `api/verify.js` | `POST /api/verify` ตรวจ token / จำลองการชำระเงิน |
-| `server.js` | เซิร์ฟเวอร์ทดสอบบนเครื่อง (`node server.js` → http://localhost:3000) |
+| `dev-server.js` | เซิร์ฟเวอร์ทดสอบบนเครื่อง (`node dev-server.js` → http://localhost:3000) — ห้ามตั้งชื่อเป็น server.js เพราะ Vercel จะจับเป็นเซิร์ฟเวอร์หลัก |
 | `vendor/qrcode-generator.js` | ไลบรารีวาด QR (MIT) |
 
 ## API
